@@ -94,7 +94,7 @@ const Author = () => {
                       {authorData ? (
                         <>
                           <div className="profile_follower">
-                            {authorData.follower + (isFollowing ? 1 : 0)}{" "}
+                            {authorData.followers + (isFollowing ? 1 : 0)}{" "}
                             followers
                           </div>
                           {isFollowing ? (
