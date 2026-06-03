@@ -1,7 +1,31 @@
-import React from "react";
+import React, { useEffect} from "react";
 import { Link } from "react-router-dom";
+import AOS from 'aos';
+import 'aos/dist/aos.css';
 
 const BrowseByCategory = () => {
+  useEffect(() => {
+    AOS.init({
+      disable: false,
+      startEvent: 'DOMContentLoaded',
+      initClassName: 'aos-init',
+      animatedClassName: 'aos-animate',
+      useClassNames: false,
+      disableMutationObserver: false,
+      debounceDelay: 50,
+      throttleDelay: 99,
+      offset: 120,
+      delay: 0,
+      duration: 1200,
+      easing: 'ease',
+      once: false,
+      mirror: false,
+      anchorPlacement: 'top-bottom',
+    });
+
+    AOS.refresh();
+  }, []);
+
   return (
     <section id="section-category" className="no-top">
       <div className="container">
@@ -12,37 +36,37 @@ const BrowseByCategory = () => {
               <div className="small-border bg-color-2"></div>
             </div>
           </div>
-          <div className="col-md-2 col-sm-4 col-6 mb-sm-30">
+          <div className="col-md-2 col-sm-4 col-6 mb-sm-30" data-aos="fade-right">
             <Link to="/explore" className="icon-box style-2 rounded">
               <i className="fa fa-image"></i>
               <span>Art</span>
             </Link>
           </div>
-          <div className="col-md-2 col-sm-4 col-6 mb-sm-30">
+          <div className="col-md-2 col-sm-4 col-6 mb-sm-30" data-aos="fade-right" data-aos-delay=".3s">
             <Link to="/explore" className="icon-box style-2 rounded">
               <i className="fa fa-music"></i>
               <span>Music</span>
             </Link>
           </div>
-          <div className="col-md-2 col-sm-4 col-6 mb-sm-30">
+          <div className="col-md-2 col-sm-4 col-6 mb-sm-30" data-aos="fade-right" data-aos-delay=".5s">
             <Link to="/explore" className="icon-box style-2 rounded">
               <i className="fa fa-search"></i>
               <span>Domain Names</span>
             </Link>
           </div>
-          <div className="col-md-2 col-sm-4 col-6 mb-sm-30">
+          <div className="col-md-2 col-sm-4 col-6  mb-sm-30" data-aos="fade-right" data-aos-delay=".7s">
             <Link to="/explore" className="icon-box style-2 rounded">
               <i className="fa fa-globe"></i>
               <span>Virtual Worlds</span>
             </Link>
           </div>
-          <div className="col-md-2 col-sm-4 col-6 mb-sm-30">
+          <div className="col-md-2 col-sm-4 col-6  mb-sm-30" data-aos="fade-right" data-aos-delay=".9s">
             <Link to="/explore" className="icon-box style-2 rounded">
               <i className="fa fa-vcard"></i>
               <span>Trading Cards</span>
             </Link>
           </div>
-          <div className="col-md-2 col-sm-4 col-6 mb-sm-30">
+          <div className="col-md-2 col-sm-4 col-6  mb-sm-30" data-aos="fade-right" data-aos-delay=".11s">
             <Link to="/explore" className="icon-box style-2 rounded">
               <i className="fa fa-th"></i>
               <span>Collectibles</span>

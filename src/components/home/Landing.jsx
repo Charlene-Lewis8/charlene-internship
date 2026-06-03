@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect } from "react";
 import NFT from "../../images/nft.png";
 import backgroundImage from "../../images/bg-shape-1.jpg";
 import { Link } from "react-router-dom";
@@ -7,23 +7,27 @@ import 'aos/dist/aos.css';
 
 const Landing = () => {
 
-  AOS.init({ 
-    disable: false,
-    startEvent: 'DOMContentLoaded',
-    initClassName: 'aos-init',
-    animatedClassName: 'aos-animate',
-    useClassNames: false,
-    disableMutationObserver: false,
-    debounceDelay: 50,
-    throttleDelay: 99,
-    offset: 120,
-    delay: 0,
-    duration: 1200,
-    easing: 'ease',
-    once: false,
-    mirror: false,
-    anchorPlacement: 'top-bottom',
-  });
+  useEffect(() => {
+    AOS.init({ 
+      disable: false,
+      startEvent: 'DOMContentLoaded',
+      initClassName: 'aos-init',
+      animatedClassName: 'aos-animate',
+      useClassNames: false,
+      disableMutationObserver: false,
+      debounceDelay: 50,
+      throttleDelay: 99,
+      offset: 120,
+      delay: 0,
+      duration: 1200,
+      easing: 'ease',
+      once: false,
+      mirror: false,
+      anchorPlacement: 'top-bottom',
+    });
+    
+    AOS.refresh();
+  }, []);
 
   return (
     <section
@@ -36,22 +40,22 @@ const Landing = () => {
       <div className="v-center">
         <div className="container">
           <div className="row align-items-center">
-            <div className="col-md-6">
+            <div className="col-md-6" >
               <div className="spacer-single"></div>
-              <h6>
-                <span className="text-uppercase id-color-2" data-aos="slide-up" data-aos-delay=".5s">
+              <h6 data-aos="slide-up">
+                <span className="text-uppercase id-color-2">
                   Ultraverse Market
                 </span>
               </h6>
               <div className="spacer-10" ></div>
               <h1 data-aos="slide-up" data-aos-delay=".75s">Create, sell or collect digital items.</h1>
-              <p className="lead"  data-aos="slide-up" data-aos-delay="1s">
+              <p className="lead" data-aos="slide-up" data-aos-delay=".75s">
                 Unit of data stored on a digital ledger, called a blockchain,
                 that certifies a digital asset to be unique and therefore not
                 interchangeable
               </p>
               <div className="spacer-10"></div>
-              <Link className="btn-main lead" data-aos="slide-up" data-aos-delay="1.25s" to="/explore">
+              <Link className="btn-main lead" to="/explore" data-aos="slide-up" data-aos-delay="1.25s">
                 Explore
               </Link>
               <div className="mb-sm-30"></div>
