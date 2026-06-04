@@ -4,8 +4,7 @@ import WOW from "wowjs";
 import { Link, useParams } from "react-router-dom";
 import axios from "axios";
 import Skeleton from "../components/UI/Skeleton";
-import AuthorImage from "../images/author_thumbnail.jpg";
-import nftImage from "../images/nftImage.jpg";
+
 
 const ItemDetails = () => {
   const [nftItem, setNftItem] = useState("");
